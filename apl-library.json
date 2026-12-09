@@ -1,20 +1,20 @@
 {
-  "name": "fundedness",
-  "package": "fundedness",
-  "version": "1.0.0",
-  "title": "مكتبة fundedness — مكتبة fundedness للغة APL للغة APL",
-  "description": "مكتبة fundedness للغة APL. كلمات عربية للغة APL تلف حزمة fundedness.",
-  "entry": "fundedness_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fundedness"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fundedness"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fundedness"
+ "name": "fundedness",
+ "package": "fundedness",
+ "version": "1.0.0",
+ "title": "مكتبة fundedness للغة APL",
+ "description": "مكتبة fundedness للغة APL. كلمات عربية للغة APL تلف حزمة fundedness.",
+ "entry": "fundedness_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fundedness"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fundedness"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fundedness"
 }
