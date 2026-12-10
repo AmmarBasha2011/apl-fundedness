@@ -3,7 +3,7 @@
  "package": "fundedness",
  "version": "1.0.0",
  "title": "مكتبة fundedness للغة APL",
- "description": "مكتبة fundedness للغة APL. كلمات عربية للغة APL تلف حزمة fundedness.",
+ "description": "تخطيط مالي شخصي بمحاكاة مونت كارلو بأسماء عربية: سياسات التوزيع ومسارها.",
  "entry": "fundedness_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
